@@ -14,6 +14,4 @@ Fasta validator look for formating issues and invalid sequences in a file.
 * Sequences letters must follow 'IUB/IUPAC'  
 * Warning on exceeding 80 letters in a line  
 * Empty files will be considered invalid  
-* whitespaces and empty-lines are allowed and ignored  
-* Rules for Nucleotide sequences:  Valid letters : 'ACGT' + 'NUKSYMWRBDHV' + '-'
-* Rules for Amino Acid(Protein):  Valid letters : 'A-Z' + '-' + '.'
+* whitespaces and empty-lines are allowed and ignored
