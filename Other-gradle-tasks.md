@@ -6,4 +6,4 @@
 * Replace new 'so-simple.obo' with the existing file 'src/resources/gff3/so-simple.obo'<br/>You can download Sequence Ontology file from [So-Ontology Github repository](https://github.com/The-Sequence-Ontology/SO-Ontologies).
 * then run task: 
   - ```$ ./gradlew processSequenceOntologyTerms```
-  - this gradle task will extract all the SO terms and create or replace 'processed_so_terms.obo' file in the same directory that will be used by GFF3 validator.
+  - this gradle task will extract all the SO terms and create or replace 'processed_so_terms.obo' file in the resource directory(src/resources/gff3) that will be used by GFF3 validator.
