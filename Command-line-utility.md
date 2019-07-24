@@ -2,6 +2,7 @@
 
 ### Step 1: Get biovalidator Fat-Jar(either build from source or dirctly download from bintray)
 * Build from source : $ ./gradlew createFatJar
+ - The above task will create an executable jar in 'build/libs' directory of the project.
 * Or Download fat-jar version of biovalidator from bintray
 
 ### Setp 2: After building or downloading the jar, run this as an executable jar file
