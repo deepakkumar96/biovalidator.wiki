@@ -1,5 +1,5 @@
 ## Building a jar with dependencies
-* $./gradlew createFatJar
+* $ ./gradlew createFatJar
 * This will create an executable jar with all the dependencies that the project has in 'build/libs' directory.
 
 ## Updating Sequence-Ontology terms file for GFF3 validator
