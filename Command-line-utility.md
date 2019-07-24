@@ -1,10 +1,10 @@
 ## Using BioValidator as command-line utility
 
 ### Step 1: Get biovalidator Fat-Jar(either build from source or dirctly download from bintray)
-* Build from source : $ gradle createFatJar
+* Build from source : $ ./gradlew createFatJar
 * Or Download fat-jar version of biovalidator from bintray
 
-### Setp 2: run as an executable jar file
+### Setp 2: After building or downloading the jar, run this as an executable jar file
 * java -jar biovalidator-0.1.0.jar --help
 
 
