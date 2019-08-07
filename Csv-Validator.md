@@ -1,3 +1,4 @@
+
 ## Csv|Tsv Validator
 
 CSV validator does not validate against schema but rather it validates the consistency of CSV data, it checks whether a particular column is consistent throughout all the rows of CSV data or not.
@@ -44,9 +45,9 @@ CSV validator does not validate against schema but rather it validates the consi
     * $ java -jar biovalidator.jar -f /path/to/file -w -s (here '-w' for showing warnings and '-s' for strict mode) 
    * Warnings:
       1. data in column 1 does not confirms to one or more pattern, look like this column has data with some random pattern:
-	     * values similar to pattern(LD)  'FBgn000' has 5 counts
-	     * values similar to pattern(L)  'FBg' has 1 counts
+		   * values similar to pattern(LD)  'FBgn000' has 5 counts
+		   * values similar to pattern(L)  'FBg' has 1 counts
 
-	2. data is not consistent in column 2 and row 5, most rows have boolean but 1 rows have non-boolean values(s)
-	3. data is not consistent in column 3 and row 5, most rows have float but 1 rows have non-float values(s)
+	  2. data is not consistent in column 2 and row 5, most rows have boolean but 1 rows have non-boolean values(s)
+	  3. data is not consistent in column 3 and row 5, most rows have float but 1 rows have non-float values(s)
 
