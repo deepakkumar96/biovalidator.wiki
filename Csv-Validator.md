@@ -51,3 +51,7 @@ CSV validator does not validate against schema but rather it validates the consi
 	  2. data is not consistent in column 2 and row 5, most rows have boolean but 1 rows have non-boolean values(s)
 	  3. data is not consistent in column 3 and row 5, most rows have float but 1 rows have non-float values(s)
 
+## Notes:
+* warning is not enabled by default by the validator, so use '-w' to show the warning messages
+* use '-s' argument to validate strictly
+* use '-p' argument to validate permissively (by default)
